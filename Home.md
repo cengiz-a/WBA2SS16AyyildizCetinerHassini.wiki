@@ -1,1 +1,1 @@
-Welcome to the WBA2SS16AyyildizCetinerHassini wiki!
+Willkommen auf dem Wiki!
