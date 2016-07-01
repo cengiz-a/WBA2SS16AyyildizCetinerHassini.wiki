@@ -25,5 +25,3 @@ Der Client kann vom Dienstnutzer eine gewünschte Formatierung von Inhalten verl
 Entwickler:
 
 Cengizhan Ayyildiz
-Sami Hassini
-Aziz Cetiner
